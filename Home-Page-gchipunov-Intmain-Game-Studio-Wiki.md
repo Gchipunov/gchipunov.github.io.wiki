@@ -2,6 +2,8 @@ Welcome to the gchipunov.github.io wiki!
 
 
 CrimeWars:Source Wiki
+[CrimeWars Source Wiki](https://github.com/Gchipunov/gchipunov.github.io/wiki/CrimeWars:-Source)
+
 
 Alliance and Allegiance Wiki
    
