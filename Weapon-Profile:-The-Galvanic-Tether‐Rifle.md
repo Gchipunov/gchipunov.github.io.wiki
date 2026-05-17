@@ -7,6 +7,9 @@ Weapon Profile: The Galvanic Tether-Rifle![alt](url)
 * **Primary Role:** High-Mobility Combat, Crowd Control, Vertical Dominance
 
 ---
+<img width="2816" height="1536" alt="Gemini_Generated_Image_6i94kf6i94kf6i94" src="https://github.com/user-attachments/assets/c6290bdc-30b1-4c7d-b0ff-7904984ba1bc" />
+<img width="2816" height="1536" alt="Gemini_Generated_Image_imp3z6imp3z6imp3" src="https://github.com/user-attachments/assets/395ce47e-8654-490f-a901-d2a35d9c7713" />
+
 
 ## Overview
 The **Galvanic Tether-Rifle** (popularly known as the **"Jolt-Rifle"**) is a prototype weapon engineered for zero-gravity and high-verticality combat environments. Utilizing a specialized dual-chamber assembly, the rifle is capable of instantly ionizing seamless architectural surfaces to grant the user unmatched climbing freedom, while its primary fire features a hyper-reactive kinetic discharge capable of manipulating both enemy and user momentum.
